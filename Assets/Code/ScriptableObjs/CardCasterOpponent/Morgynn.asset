@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3cfe2fe6f066d04b92273b9857ee8f3, type: 3}
+  m_Name: Morgynn
+  m_EditorClassIdentifier: 
+  Name: Morgynn
+  ResetRange: 5
+  ChanceForHigher: 7
+  Deck:
+  - {fileID: 11400000, guid: 8353784f29b0a0b4cbf834973488a6ba, type: 2}
+  - {fileID: 11400000, guid: 760c86f8ee8031a4f80e8f2c0602779c, type: 2}
+  - {fileID: 11400000, guid: 9f7afce2c1300a14c86aed628c1967ba, type: 2}
+  - {fileID: 11400000, guid: 5e8d3b17cb7936649af75f5c6ba0127a, type: 2}
+  - {fileID: 11400000, guid: a3be7705b444fa94abd284f586794334, type: 2}
+  - {fileID: 11400000, guid: 35caaab2f46ad2a4581bc73cc1fc7b38, type: 2}
+  - {fileID: 11400000, guid: 8f52eb97b59a5054f842dc45d733955a, type: 2}
+  - {fileID: 11400000, guid: 87fc914109e811349ad042f890730070, type: 2}
+  - {fileID: 11400000, guid: 3e33a83cefb84a34c9110876e498b7b9, type: 2}
+  - {fileID: 11400000, guid: e4bc6924a41204640bd0f048b210e143, type: 2}
